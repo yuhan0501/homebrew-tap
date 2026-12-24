@@ -1,7 +1,5 @@
 cask "magictap" do
   version "1.0.0"
-  # Replace sha256 with the MagicTap-1.0.0-universal.dmg digest from dist/SHA256SUMS.txt
-  # after publishing the matching GitHub Release.
   sha256 "76694e80f84720bd3db0162718485015e74ddf5de2e98241bd1d6f1c38ffefc9"
 
   url "https://github.com/yuhan0501/MagicTap/releases/download/v#{version}/MagicTap-#{version}-universal.dmg",
