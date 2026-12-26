@@ -1,6 +1,6 @@
 cask "magictap" do
-  version "1.0.0"
-  sha256 "76694e80f84720bd3db0162718485015e74ddf5de2e98241bd1d6f1c38ffefc9"
+  version "1.0.1"
+  sha256 "5fb25ea651c9ca5826bbc94d93cfac24449ae517ac12be125c338cb5ff1e18b9"
 
   url "https://github.com/yuhan0501/MagicTap/releases/download/v#{version}/MagicTap-#{version}-universal.dmg"
   name "MagicTap"
